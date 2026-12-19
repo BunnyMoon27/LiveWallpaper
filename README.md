@@ -31,3 +31,5 @@ The app checks for a new version once a day and installs it by itself. You can t
 ## Credits
 
 Wallpapers in Discover come from MotionBGs, Lively Wallpaper, DesktopHut and Gameograf and belong to their creators. For personal use.
+
+HEVC wallpapers are converted using [libde265](https://github.com/strukturag/libde265) (LGPL-3.0). It ships unmodified as `libde265.dll`, placed next to the app on first use, and can be swapped for your own build of libde265 1.1.3.
