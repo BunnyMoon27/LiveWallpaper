@@ -1,12 +1,12 @@
-# Bunpaper
+# BunPaper
 
-Animated wallpapers for Windows 10 and 11. Light and quiet: it pauses by itself while you game or work. (Bunpaper used to be called BunWallpaper.)
+Animated wallpapers for Windows 10 and 11. Light and quiet: it pauses by itself while you game or work. (BunPaper used to be called BunWallpaper.)
 
 ## Install
 
-1. Download **Bunpaper.exe** from [Releases](https://github.com/BunnyMoon27/LiveWallpaper/releases/latest).
-2. Make a folder for it, for example `Documents\Bunpaper`, and put the exe there. It saves its settings and wallpapers in that folder.
-3. Double-click it.
+1. Download **BunPaper.exe** from [Releases](https://github.com/BunnyMoon27/LiveWallpaper/releases/latest).
+2. Double-click it. A setup window asks for the folder, and if you want a desktop shortcut, a Start menu entry and starting with Windows.
+3. Press **Install**. No administrator is needed. You can delete the downloaded file after.
 
 Windows may say "Windows protected your PC" because the app is new. Click **More info**, then **Run anyway**.
 
@@ -14,7 +14,8 @@ Windows may say "Windows protected your PC" because the app is new. Click **More
 
 - **Library**: your wallpapers. Click one to set it.
 - **Discover**: browse and download free live wallpapers, many in 4K (anime, games, cars, nature and more).
-- **Editor**: turn a picture into a moving wallpaper. In the Library, choose **Animate a picture**.
+- **Community**: wallpapers made and shared by other BunPaper users.
+- **Editor**: turn a picture into a moving wallpaper. Open it from the side bar and choose **New wallpaper**.
 - **Interactive**: wallpapers that react when you click or drag them, like Bunny and Koi Pond.
 - **Day and date**: big letters over any wallpaper. Turn it on in Settings, under **Date and song**.
 - **Day and night**: wallpapers that follow your clock, with sun at noon and the moon at night. Set your sunrise and sunset in Settings.
@@ -30,9 +31,9 @@ The app checks for a new version once a day and installs it by itself. You can t
 
 ## Uninstall
 
-1. In **Settings**, turn off **Start with Windows**, **Show on lock screen** and **Same picture at startup**. This brings back your old pictures.
-2. Right-click the tray icon and choose **Quit**.
-3. Delete the folder.
+In Windows, open **Settings → Apps → Installed apps**, find **BunPaper** and choose **Uninstall**. Your old desktop and lock screen pictures come back. You choose whether your wallpapers are deleted too.
+
+Not in that list? Your copy is from before 1.1.2. Download the new BunPaper.exe and open it: it offers to update your copy and adds it to the list.
 
 ## Credits
 
