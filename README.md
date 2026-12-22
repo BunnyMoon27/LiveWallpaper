@@ -1,11 +1,11 @@
-# BunWallpaper
+# Bunpaper
 
-Animated wallpapers for Windows 10 and 11. Light and quiet: it pauses by itself while you game or work.
+Animated wallpapers for Windows 10 and 11. Light and quiet: it pauses by itself while you game or work. (Bunpaper used to be called BunWallpaper.)
 
 ## Install
 
-1. Download **BunWallpaper.exe** from [Releases](https://github.com/BunnyMoon27/LiveWallpaper/releases/latest).
-2. Make a folder for it, for example `Documents\BunWallpaper`, and put the exe there. It saves its settings and wallpapers in that folder.
+1. Download **Bunpaper.exe** from [Releases](https://github.com/BunnyMoon27/LiveWallpaper/releases/latest).
+2. Make a folder for it, for example `Documents\Bunpaper`, and put the exe there. It saves its settings and wallpapers in that folder.
 3. Double-click it.
 
 Windows may say "Windows protected your PC" because the app is new. Click **More info**, then **Run anyway**.
