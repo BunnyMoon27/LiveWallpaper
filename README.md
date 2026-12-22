@@ -14,6 +14,12 @@ Windows may say "Windows protected your PC" because the app is new. Click **More
 
 - **Library**: your wallpapers. Click one to set it.
 - **Discover**: browse and download free live wallpapers, many in 4K (anime, games, cars, nature and more).
+- **Editor**: turn a picture into a moving wallpaper. In the Library, choose **Animate a picture**.
+- **Interactive**: wallpapers that react when you click or drag them, like Bunny and Koi Pond.
+- **Day and date**: big letters over any wallpaper. Turn it on in Settings, under **Date and song**.
+- **Day and night**: wallpapers that follow your clock, with sun at noon and the moon at night. Set your sunrise and sunset in Settings.
+- **Problems**: if something fails, the app tells you. Report it with one button; nothing is sent by itself.
+- **Share**: right-click a wallpaper to save it as one file, or to send it to the Community gallery.
 - **Settings**: performance, pausing, lock screen, startup and updates.
 
 The app lives in the tray, near the clock. Double-click the icon to open it.
@@ -30,6 +36,6 @@ The app checks for a new version once a day and installs it by itself. You can t
 
 ## Credits
 
-Wallpapers in Discover come from MotionBGs, Lively Wallpaper, DesktopHut and Gameograf and belong to their creators. For personal use.
+Wallpapers in Discover come from MotionBGs, Lively Wallpaper, DesktopHut and Gameograf, and from people who share their own, and belong to their creators. For personal use.
 
 HEVC wallpapers are converted using [libde265](https://github.com/strukturag/libde265) (LGPL-3.0). It ships unmodified as `libde265.dll`, placed next to the app on first use, and can be swapped for your own build of libde265 1.1.3.
