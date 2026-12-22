@@ -19,7 +19,7 @@ Windows may say "Windows protected your PC" because the app is new. Click **More
 - **Interactive**: wallpapers that react when you click or drag them, like Bunny and Koi Pond.
 - **Day and date**: big letters over any wallpaper. Turn it on in Settings, under **Date and song**.
 - **Day and night**: wallpapers that follow your clock, with sun at noon and the moon at night. Set your sunrise and sunset in Settings.
-- **Problems**: if something fails, the app tells you. Report it with one button; nothing is sent by itself.
+- **Logs**: if something fails, the app tells you and writes it down (Settings > Logs). Report it with one button; nothing is sent by itself.
 - **Share**: right-click a wallpaper to save it as one file, or to send it to the Community gallery.
 - **Settings**: performance, pausing, lock screen, startup and updates.
 
