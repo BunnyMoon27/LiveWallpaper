@@ -1,0 +1,30 @@
+# Label a "[Wallpaper]" issue "approved" and it joins the gallery. Only people with write access can add labels.
+name: Add to gallery
+on:
+  issues:
+    types: [labeled]
+permissions:
+  contents: write
+  issues: write
+concurrency: gallery
+jobs:
+  add:
+    if: github.event.label.name == 'approved'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 community/approve.py
+        env: # passed as values, never pasted into the script
+          BODY: ${{ github.event.issue.body }}
+          TITLE: ${{ github.event.issue.title }}
+          AUTHOR: ${{ github.event.issue.user.login }}
+          NUMBER: ${{ github.event.issue.number }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add community
+          git commit -m "Gallery: add #${{ github.event.issue.number }}"
+          git push
+          gh issue close ${{ github.event.issue.number }} --comment "Added to the gallery. Thank you!"
+        env:
+          GH_TOKEN: ${{ github.token }}
