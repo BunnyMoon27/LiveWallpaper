@@ -14,16 +14,16 @@ Windows may say "Windows protected your PC" because the app is new. Click **More
 
 - **Library**: your wallpapers. Click one to set it.
 - **Discover**: browse and download free live wallpapers, many in 4K (anime, games, cars, nature and more).
-  MoeWalls is preview only in the app: **Get on MoeWalls** opens the page, you download there, then drop the file into BunPaper.
-- **Community**: wallpapers made and shared by other BunPaper users.
-- **Editor**: turn a picture into a moving wallpaper. Open it from the side bar and choose **New wallpaper**.
-- **Widgets**: a clock, weather, CPU and memory use, a calendar and notes on your desktop. Drag them where you want.
+- **Community**: wallpapers made and shared by other BunPaper users. Choose your name, then press **Send a wallpaper** (needs a GitHub account; each one is checked before it shows).
+- **Editor**: turn a picture into a moving wallpaper. Open it from the side bar and choose **New wallpaper**. **Edit a copy** adds to a video wallpaper (.mp4 or .webm, up to 300 MB) and can trim its loop.
+- **Widgets**: a clock, weather, CPU and memory use, a calendar and notes on your desktop. Drag them onto the preview, pick a look, lock them, then press **Save to desktop**.
 - **Music**: bars, a circle or a pulse that move with your music, over any wallpaper. Pick one in the wallpaper's settings.
 - **Interactive**: wallpapers that react when you click or drag them. Make your own in the Editor.
 - **Day and date**: big letters over any wallpaper. Turn it on in Settings, under **Date and song**.
-- **Day and night**: themes that follow your clock. Set your sunrise and sunset in Settings.
+- **Day and night**: themes that follow your clock. Set your sunrise and sunset in Settings, or pick a day wallpaper and a night wallpaper there.
 - **Logs**: if something fails, the app tells you and writes it down (Settings > Logs). Report it with one button; nothing is sent by itself.
 - **Share**: right-click a wallpaper to save it as one file, or to send it to the Community gallery.
+- **Backup**: **Settings > General** saves your settings and wallpapers in one .zip file, and restores it.
 - **Settings**: performance, pausing, lock screen, startup and updates.
 
 The app lives in the tray, near the clock. Double-click the icon to open it.
