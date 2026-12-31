@@ -14,6 +14,7 @@ Windows may say "Windows protected your PC" because the app is new. Click **More
 
 - **Library**: your wallpapers. Click one to set it.
 - **Discover**: browse and download free live wallpapers, many in 4K (anime, games, cars, nature and more).
+  MoeWalls is preview only in the app: **Get on MoeWalls** opens the page, you download there, then drop the file into BunPaper.
 - **Community**: wallpapers made and shared by other BunPaper users.
 - **Editor**: turn a picture into a moving wallpaper. Open it from the side bar and choose **New wallpaper**.
 - **Widgets**: a clock, weather, CPU and memory use, a calendar and notes on your desktop. Drag them where you want.
@@ -39,6 +40,6 @@ Not in that list? Your copy is from before 1.1.2. Download the new BunPaper.exe 
 
 ## Credits
 
-Wallpapers in Discover come from MotionBGs, Lively Wallpaper, DesktopHut and Gameograf, and from people who share their own, and belong to their creators. For personal use. Weather data by [Open-Meteo.com](https://open-meteo.com/).
+Wallpapers in Discover come from MotionBGs, Lively Wallpaper, DesktopHut, Gameograf and MoeWalls, and from people who share their own, and belong to their creators. For personal use. Weather data by [Open-Meteo.com](https://open-meteo.com/).
 
 HEVC wallpapers are converted using [libde265](https://github.com/strukturag/libde265) (LGPL-3.0). It ships unmodified as `libde265.dll`, placed next to the app on first use, and can be swapped for your own build of libde265 1.1.3.
