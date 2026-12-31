@@ -26,7 +26,10 @@ def read(body, title, author, number, fetch, folder):
     tags = re.search(r"\*\*Tags\*\*[^\n]*\n+([^\n]*)", body)
     tags = tags.group(1).strip()[:200] if tags and not tags.group(1).startswith("I made this") else ""
     title = re.sub(r"^\[Wallpaper\]\s*", "", title).strip()[:80] or str(info.get("name"))[:80]
-    items.append({"id": number, "title": title, "author": author, "tags": tags, "file": link.group(0)})
+    # The name typed in the app, if any; the GitHub account is kept beside it.
+    by = re.search(r"\*\*By\*\*[^\n]*\n([^\n*]*)", body)
+    name = re.sub(r"[<>\[\]`#@]", "", by.group(1)).strip()[:30] if by else ""
+    items.append({"id": number, "title": title, "author": name or author, "github": author, "tags": tags, "file": link.group(0)})
     os.makedirs(os.path.join(folder, "thumbs"), exist_ok=True)
     open(os.path.join(folder, "thumbs", f"{number}.jpg"), "wb").write(thumb)
     json.dump(items, open(index, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
